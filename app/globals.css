@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&display=swap');
+
+:root {
+  --background: #0a0a0a;
+  --foreground: #ededed;
+}
+
+/* কাস্টম স্টাইলিশ ফন্ট সেটআপ */
+body {
+  font-family: 'Outfit', sans-serif;
+  background-color: var(--background);
+  color: var(--foreground);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: 'Outfit', sans-serif;
+}
+
+/* অতিরিক্ত কিছু গ্লোয়িং এবং স্মুথ এফেক্ট */
+button {
+  transition: all 0.3s ease-in-out;
+}
+
+::selection {
+  background-color: #3b82f6;
+  color: white;
+}
